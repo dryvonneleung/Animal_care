@@ -1,0 +1,4 @@
+*.backup.html
+.env
+__pycache__/
+.venv/
